@@ -1,20 +1,28 @@
 # Python Projects 🐍
 
-A collection of Python projects and practice programs created while learning Python.
+A collection of Python projects and practice programs created during my Python learning journey.
 
-## Projects
+## 📂 Projects
 
-### 1. BMI Calculator
-A simple Python program that calculates BMI and classifies the result.
+| Project | Description |
+|---|---|
+| [BMI Calculator](BMI.py) | Calculates BMI and classifies the result. |
+| [Hello World](hello.py) | Basic Python program for practicing the fundamentals. |
 
-## Skills
+## 🛠️ Skills
 
 - Python
 - Basic Programming
-- Problem Solving
 - Conditional Statements
+- Problem Solving
 
-## About
+## 🎯 Goal
 
-This repository contains my Python learning journey and projects.
+I'm learning Python as a foundation for my journey into
+Artificial Intelligence, Machine Learning, and Data Science.
+
 More projects will be added as I continue learning.
+
+---
+
+⭐ Thanks for visiting my repository!
