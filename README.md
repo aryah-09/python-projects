@@ -8,6 +8,7 @@ A collection of Python projects and practice programs created during my Python l
 |---|---|
 | [BMI Calculator](BMI.py) | Calculates BMI and classifies the result. |
 | [Hello World](hello.py) | Basic Python program for practicing the fundamentals. |
+| [School Grade](School%20Grade.py) | Calculates student grades based on marks. |
 
 ## 🛠️ Skills
 
